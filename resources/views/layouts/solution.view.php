@@ -17,7 +17,7 @@
 
     <div>
         <h2>Solution</h2>
-        <p><?= nl2br(htmlspecialchars($solution)) ?></p>
+        <p><?= nl2br($solution) ?></p>
     </div>
 </main>
 

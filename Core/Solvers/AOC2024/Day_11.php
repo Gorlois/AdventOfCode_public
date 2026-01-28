@@ -38,7 +38,7 @@ class Day_11 extends Day
         $input = str_replace("\r\n", "", $this->input);
         $ans = 0;
         foreach (array_map('intval', explode(" ", $input)) as $stone) {
-            $ans += $this->memoize("blink:$stone,75", function() use ($stone) {
+            $ans += $this->memoize("blink:$stone,75", function () use ($stone) {
                 return $this->blink($stone, 75);
             });
         }
@@ -50,12 +50,13 @@ class Day_11 extends Day
         if ($blinks <= 0) {
             return 1;
         }
-        
+
         $blinks--;
 
         $stone_count = 0;
-        foreach ($this->memoize("split:$stone", function() use ($stone) {
-            return $this->split_stone($stone); }) as $split_stone) {
+        foreach ($this->memoize("split:$stone", function () use ($stone) {
+            return $this->split_stone($stone);
+        }) as $split_stone) {
             $stone_count += $this->memoize("blink:$split_stone,$blinks", function () use ($blinks, $split_stone) {
                 return $this->blink($split_stone, $blinks);
             });

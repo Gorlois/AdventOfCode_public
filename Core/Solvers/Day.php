@@ -20,7 +20,7 @@ class Day{
             default => "the solution for part $this->part has not been implemented yet"
         };
         $runtime = microtime(true) - $time_start;
-        $solution .= "\r\n the problem was solved in $runtime seconds";
+        $solution .= PHP_EOL."the problem was solved in $runtime seconds";
         return $solution;
     }
 

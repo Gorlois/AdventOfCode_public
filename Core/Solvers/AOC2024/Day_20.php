@@ -6,7 +6,7 @@ use Core\Helper\Splitter;
 
 class Day_20 extends Day
 {
-    private function p_1()
+    protected function part_1()
     {
         $inp = Splitter::splitOnLinebreak($this->input);
         foreach ($inp as $y => $row) {
@@ -68,7 +68,7 @@ class Day_20 extends Day
         return "there where $ans cheats that saved at least $min_saved s time";
     }
 
-    private function p_2()
+    protected function part_2()
     {
         $inp = Splitter::splitOnLinebreak($this->input);
         foreach ($inp as $y => $row) {

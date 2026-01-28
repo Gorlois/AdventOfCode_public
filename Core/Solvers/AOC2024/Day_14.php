@@ -123,8 +123,6 @@ class Day_14 extends Day
             $map .= "\r\n";
         }
 
-
-
         return "at $t_var_x s the robots clustered around a vertical line  \r\n and at $t_var_y s the robots clustered around a horizontal line \r\n this means that at frame $frame there should be a christmas tree as that is when the robots first have low variance on both a vertical and a horizontal line \r\n that would look like \r\n $map \r\n";
     }
 }
