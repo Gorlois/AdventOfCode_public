@@ -51,6 +51,7 @@ class Day_21 extends Day {
     }
 
     protected function part_2() {
+        // so the horizontal and vertical axis starting from S are both empty
         return "pain";
     }
 
